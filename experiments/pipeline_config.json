@@ -1,0 +1,15 @@
+{
+  "root": "C:\\3D_27",
+  "ffmpeg": "C:\\Code\\.conda-envs\\gaussian_splatting_py310\\lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe",
+  "colmap": "C:\\tools\\COLMAP.bat",
+  "default_conda_env": "C:\\Code\\.conda-envs\\gaussian_splatting_py310",
+  "standard_resolution": [
+    1280,
+    720
+  ],
+  "split": {
+    "train": 0.85,
+    "test": 0.15,
+    "deterministic": true
+  }
+}

@@ -1,0 +1,5 @@
+model,dataset,iterations,views,psnr,ssim,lpips,note
+Original 3DGS,Tanks and Temples Truck,30000,32,25.8923,0.8931,0.0849,existing formal output re-evaluated
+Thermal-style 3DGS,Huanghelou IR,7000,25,24.4477,0.9293,0.0651,fixed 85/15 test split
+Mip-Splatting,Huanghelou RGB,7000,162,31.8685,0.9673,0.0289,all-view evaluation; strict test-only pending
+

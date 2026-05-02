@@ -19,3 +19,12 @@ __pycache__/
 *.pt
 *.onnx
 
+# Project-scale datasets, cloned upstream repos, and generated experiment outputs
+dataall/
+experiments/logs/
+experiments/results/
+experiments/figures/
+experiments/meshes/
+projects/
+Instant-NGP-for-RTX-3000-and-4000/
+ViewDiff-main/
