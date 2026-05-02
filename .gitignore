@@ -1,0 +1,21 @@
+# Local Python environments
+.venv/
+__pycache__/
+*.pyc
+
+# Large local datasets and generated outputs
+3DGS/data/
+3DGS/output/
+3DGS/downloads/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# Common model/checkpoint artifacts
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
